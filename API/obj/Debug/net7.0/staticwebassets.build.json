@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "CAtmKReQJqLyZ3PXly1D1CxiHpGnXSy6/tOUxiI/ud4=",
+  "Source": "API",
+  "BasePath": "_content/API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "API\\wwwroot",
+      "Source": "API",
+      "ContentRoot": "C:\\Users\\Vukasin\\Desktop\\HeatingPlantApplication\\API\\wwwroot\\",
+      "BasePath": "_content/API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Vukasin\\Desktop\\HeatingPlantApplication\\API\\wwwroot\\uploads\\tickets\\0d57842e-7e5d-44c0-8e0f-8a133f9c6d7a.JPG",
+      "SourceId": "API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Vukasin\\Desktop\\HeatingPlantApplication\\API\\wwwroot\\",
+      "BasePath": "_content/API",
+      "RelativePath": "uploads/tickets/0d57842e-7e5d-44c0-8e0f-8a133f9c6d7a.JPG",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\tickets\\0d57842e-7e5d-44c0-8e0f-8a133f9c6d7a.JPG"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "API", "API\API.csproj", "{8653BFD1-B4A1-4D11-9221-4E24C7F6C48B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Application", "Application\Application.csproj", "{E85BF335-1783-422C-B212-902A31AF8904}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Domain", "Domain\Domain.csproj", "{81F8184B-D425-4FE5-B4B3-4A50D5FD2F57}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Persistence", "Persistence\Persistence.csproj", "{86283787-BBC1-4F06-BC8D-C4F89A1953E3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Infrastructure", "Infrastructure\Infrastructure.csproj", "{8E103B0F-5A83-46F7-B30C-B1BB4AC22251}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "client-app", "client-app\", "{700BF01B-4F59-4282-B2D6-E26EFDD63B23}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.0"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_63836"
+		Debug.AspNetCompiler.PhysicalPath = "client-app\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_63836\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_63836"
+		Release.AspNetCompiler.PhysicalPath = "client-app\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_63836\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "63836"
+		SlnRelativePath = "client-app\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8653BFD1-B4A1-4D11-9221-4E24C7F6C48B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8653BFD1-B4A1-4D11-9221-4E24C7F6C48B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8653BFD1-B4A1-4D11-9221-4E24C7F6C48B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8653BFD1-B4A1-4D11-9221-4E24C7F6C48B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E85BF335-1783-422C-B212-902A31AF8904}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E85BF335-1783-422C-B212-902A31AF8904}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E85BF335-1783-422C-B212-902A31AF8904}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E85BF335-1783-422C-B212-902A31AF8904}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81F8184B-D425-4FE5-B4B3-4A50D5FD2F57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81F8184B-D425-4FE5-B4B3-4A50D5FD2F57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81F8184B-D425-4FE5-B4B3-4A50D5FD2F57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81F8184B-D425-4FE5-B4B3-4A50D5FD2F57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86283787-BBC1-4F06-BC8D-C4F89A1953E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86283787-BBC1-4F06-BC8D-C4F89A1953E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86283787-BBC1-4F06-BC8D-C4F89A1953E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86283787-BBC1-4F06-BC8D-C4F89A1953E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E103B0F-5A83-46F7-B30C-B1BB4AC22251}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E103B0F-5A83-46F7-B30C-B1BB4AC22251}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E103B0F-5A83-46F7-B30C-B1BB4AC22251}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E103B0F-5A83-46F7-B30C-B1BB4AC22251}.Release|Any CPU.Build.0 = Release|Any CPU
+		{700BF01B-4F59-4282-B2D6-E26EFDD63B23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{700BF01B-4F59-4282-B2D6-E26EFDD63B23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{700BF01B-4F59-4282-B2D6-E26EFDD63B23}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{700BF01B-4F59-4282-B2D6-E26EFDD63B23}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2EEA8B9C-FC26-4BEC-B025-AAF3D4DF5A39}
+	EndGlobalSection
+EndGlobal
